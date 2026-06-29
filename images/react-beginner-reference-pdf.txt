@@ -1,0 +1,4 @@
+React Beginner Reference PDF
+
+Generated PDF reference for Senior React Engineer Beginner Career Track.
+Skills: React, JavaScript, REST APIs, Testing, UI Architecture
